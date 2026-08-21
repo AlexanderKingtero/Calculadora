@@ -5,7 +5,6 @@ def es_par(numero):
       - pytest -s
       - breakpoint() / pdb para pausar la ejecución
     """
-    #breakpoint()
     if numero % 2 == 0:
         return True
     else:
